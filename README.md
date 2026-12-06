@@ -1,28 +1,13 @@
 <div align="center">
     <p align="center">
         <a href="https://wikipedia.org/wiki/Assembly_language">
-          <img width="25%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/ASM.svg" />
+          <img width="15%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/ASM.svg" />
         </a>
     </p>
 
-# **`Awesome`** [Assembly](https://wikipedia.org/wiki/Assembly_language) [Programming](https://wikipedia.org/wiki/X86_assembly_language) [Language](https://wikipedia.org/wiki/X86_instruction_listings) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-</div>
-
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/playlist?list=PL9V4Zu3RroiXc0OUA9u4KQtYUFAQog0WX&si=PY8IncGQsTuUkjGi)
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/Assembly_language)
-
-<p align="center">
-    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
-    &nbsp;
-    <a href="https://www.youtube.com/@CyberThreatDefense"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
-    &nbsp;
-    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
-    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
-</p>
-
 ```mermaid
 mindmap
-  root((Intel Assembly Instructions))
+  root((Intel<br/>Assembly<br/>Instructions))
 
     Data Transfer
       MOV
@@ -96,6 +81,76 @@ mindmap
       AVX2
       AVX512
 ```
+
+# **`Awesome`** [Assembly](https://wikipedia.org/wiki/Assembly_language) [Programming](https://wikipedia.org/wiki/X86_assembly_language) [Language](https://wikipedia.org/wiki/X86_instruction_listings) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+</div>
+
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/playlist?list=PL9V4Zu3RroiXc0OUA9u4KQtYUFAQog0WX&si=PY8IncGQsTuUkjGi)
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/Assembly_language)
+
+<p align="center">
+    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
+    &nbsp;
+    <a href="https://www.youtube.com/@CyberThreatDefense"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
+    &nbsp;
+    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
+    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
+</p>
+
+```mermaid
+timeline
+    title Evolution of x86 Assembly
+
+    1978 : 8086
+         : 16-bit x86
+         : Real mode and segmented memory
+
+    1979 : 8088
+         : 8-bit external bus
+         : Used in the IBM PC
+
+    1982 : 80286
+         : Protected mode
+
+    1985 : 80386
+         : 32-bit IA-32
+         : Paging and 32-bit registers
+
+    1989 : 80486
+         : Pipelining, cache and integrated FPU
+
+    1993 : Pentium
+         : Superscalar execution
+
+    1997 : MMX
+         : Packed-integer SIMD
+
+    1999 : SSE
+         : 128-bit XMM registers
+
+    2001 : SSE2
+         : Double-precision and integer SIMD
+
+    2003 : AMD64
+         : 64-bit long mode
+         : More registers and RIP-relative addressing
+
+    2005 : VT-x and AMD-V
+         : Hardware virtualization
+
+    2011 : AVX
+         : 256-bit YMM registers
+
+    2013 : AVX2
+         : 256-bit integer SIMD
+
+    2016 : AVX-512
+         : 512-bit ZMM registers
+
+    2020s : Modern x86-64
+          : CET, AMX, AVX10 and APX
+```
+
 ## 📖 Contents
 - [Assembler](#assembler)
 - [IDE](#ide-integrated-development-environment)
